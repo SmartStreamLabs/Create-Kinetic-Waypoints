@@ -1,0 +1,17 @@
+{
+  "configVersion": 3,
+  "enableAutomaticVolumeChange": true,
+  "hasAppliedInitialAudioDefaults": true,
+  "defaultMusicVolume": 0.0,
+  "lowerJukeboxVolume": false,
+  "defaultJukeboxVolume": 0.0,
+  "disableNarrator": true,
+  "disableAccessibilityOnboarding": true,
+  "affectSoundEffects": false,
+  "defaultSoundEffectsVolume": 0.35,
+  "showOneTimeNotification": true,
+  "warnAboutLoudAudioSettings": true,
+  "loudAudioWarningThreshold": 0.9,
+  "hasShownLoudAudioWarning": true,
+  "restoreVanillaAudioDefaultsOnNextStart": false
+}

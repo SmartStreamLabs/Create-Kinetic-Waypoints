@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "create_kinetic_waypoints:kinetic_waypoint",
+    "create_kinetic_waypoints:kinetic_waypoint_upper"
+  ]
+}

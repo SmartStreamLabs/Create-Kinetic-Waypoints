@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ECE",
+    "BQB",
+    "ASA"
+  ],
+  "key": {
+    "E": { "item": "create:electron_tube" },
+    "C": { "item": "create:precision_mechanism" },
+    "B": { "item": "create:brass_casing" },
+    "Q": { "item": "create:polished_rose_quartz" },
+    "A": { "item": "create:andesite_casing" },
+    "S": { "item": "create:shaft" }
+  },
+  "result": {
+    "id": "create_kinetic_waypoints:kinetic_waypoint",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.neoforged.net/releases' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+    repositories {
+        maven { url = 'https://maven.neoforged.net/releases' }
+        maven { url = 'https://libraries.minecraft.net/' }
+        maven { url = 'https://maven.createmod.net/' }
+        maven { url = 'https://maven.ithundxr.dev/snapshots' }
+        maven { url = 'https://maven.blamejared.com/' }
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'Create-Kinetic-Waypoints'

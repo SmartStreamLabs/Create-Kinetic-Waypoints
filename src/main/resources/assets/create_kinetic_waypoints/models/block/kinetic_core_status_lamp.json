@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/white_concrete",
+    "lamp": "minecraft:block/white_concrete"
+  },
+  "elements": [
+    { "name": "status_lamp_tint", "from": [7.25, 7.25, 7.35], "to": [8.75, 8.75, 8.65], "faces": { "north": { "texture": "#lamp" }, "east": { "texture": "#lamp" }, "south": { "texture": "#lamp" }, "west": { "texture": "#lamp" }, "up": { "texture": "#lamp" }, "down": { "texture": "#lamp" } } }
+  ]
+}

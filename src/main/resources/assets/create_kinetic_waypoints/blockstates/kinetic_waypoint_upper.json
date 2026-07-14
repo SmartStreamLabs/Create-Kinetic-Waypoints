@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "create_kinetic_waypoints:block/kinetic_waypoint_upper" },
+    "facing=east": { "model": "create_kinetic_waypoints:block/kinetic_waypoint_upper", "y": 90 },
+    "facing=south": { "model": "create_kinetic_waypoints:block/kinetic_waypoint_upper", "y": 180 },
+    "facing=west": { "model": "create_kinetic_waypoints:block/kinetic_waypoint_upper", "y": 270 }
+  }
+}
